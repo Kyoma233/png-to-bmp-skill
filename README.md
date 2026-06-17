@@ -4,6 +4,10 @@
 
 > A **Hermes Agent skill** that converts PNG images to space-efficient 8-bit BMP files using BI_RLE8 compression.
 
+[🇬🇧 English](README.md) | [🇨🇳 中文](README.zh-CN.md)
+
+---
+
 ## Overview
 
 Converts PNG images to compact 8-bit BMP files with **RLE8 (Run-Length Encoding)** compression — ideal for legacy Windows apps, logo-type images, and UI screenshots. Handles RGBA transparency, quantizes to 256 colors, and produces standard `.bmp` files that any image viewer can open.
