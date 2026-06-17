@@ -1,4 +1,4 @@
-# PNG → RLE8 BMP 转换器  中文
+# PNG → RLE8 BMP 转换器
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
